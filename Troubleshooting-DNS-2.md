@@ -24,6 +24,7 @@ Je recheck pour être sur et pareil sur le soa mais plus de problème mais le pi
 
 ![Capture d'écran 2024-12-11 160205](https://github.com/user-attachments/assets/f964999b-9ede-469c-952a-10aa9f6a666a)
 
+Je fais donc un netsat et je vois que le soa n'est à l'écoute que sur son adresse de loopback ce qui n'est pas bon
 ![Capture d'écran 2024-12-11 160256](https://github.com/user-attachments/assets/c79af8d3-0a9e-4d15-a397-60d2db1c2fdf)
 
 ![Capture d'écran 2024-12-11 160352](https://github.com/user-attachments/assets/1828d314-6b7e-40b3-9eb1-41854173b99a)
