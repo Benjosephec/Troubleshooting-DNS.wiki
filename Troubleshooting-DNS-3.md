@@ -10,7 +10,7 @@ Puis je lance une capture wireshark et j'ai une erreur similaire et l'erreur net
 ![Capture d'écran 2024-12-11 161823](https://github.com/user-attachments/assets/823df566-b6db-415a-8b4b-7f3f50579c6e)
 
 ### Dig
-Pour vérifier si le problème vient du soa je fait un dig et il marche donc ce n'est pas le soa le problèmes
+Pour vérifier si le problème vient du soa je fait un dig en utilisant le serveur soa directement avec le @ et il marche donc ce n'est pas le soa le problèmes
 ![Capture d'écran 2024-12-11 162031](https://github.com/user-attachments/assets/3af80d9a-df62-45b1-8253-291e9ecae7e3)
 ![Capture d'écran 2024-12-11 162311](https://github.com/user-attachments/assets/5b314d3b-8e23-4b6e-835a-1721ad050376)
 ![Capture d'écran 2024-12-11 162522](https://github.com/user-attachments/assets/1157718b-9497-4b3f-b5b3-402c3921f5f5)
