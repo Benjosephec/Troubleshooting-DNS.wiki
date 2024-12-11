@@ -10,7 +10,7 @@ Je ping d'abord le dns de google (`8.8.8.8` et le ping fonctionne, ensuite je pi
 pour essayer de trouver l'erreur je lance donc une capture entre le switch et le dns et je reping `www.google.com` et je vois que mes requêtes son refusées.
 ![Capture d'écran 2024-12-11 145806](https://github.com/user-attachments/assets/126194b2-03b6-4d3d-9497-8fc9546efc46)
 
-###Logs
+### Logs
 Je vais donc ensuite voir les logs du résolveur car j'ai lancer avec `named -g` et je vois cette erreur `allow-query-cache did not match`
 ![Capture d'écran 2024-12-11 145921](https://github.com/user-attachments/assets/5eec7e84-28dd-40b7-9df2-a81f850e30da)
 
