@@ -1,6 +1,7 @@
 ## Observations
 Apres avoir démarré tout mes services sans problème visible.
 Je ping d'abord le dns de google (`8.8.8.8`et le ping fonctionne, ensuite je ping `www.google.com` et c'est bon puis je tente de pinger `www.woodytoys.lab ` mais j'ai l'erreur  `Name or service not know`
+
 ![Capture d'écran 2024-12-11 161717](https://github.com/user-attachments/assets/9089419c-b768-493a-a782-56190c8b446d)
 ![Capture d'écran 2024-12-11 161823](https://github.com/user-attachments/assets/823df566-b6db-415a-8b4b-7f3f50579c6e)
 ![Capture d'écran 2024-12-11 162031](https://github.com/user-attachments/assets/3af80d9a-df62-45b1-8253-291e9ecae7e3)
