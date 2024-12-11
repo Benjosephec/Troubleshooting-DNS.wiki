@@ -5,8 +5,10 @@
 ### Wireshark
 ![Capture d'écran 2024-12-11 152634](https://github.com/user-attachments/assets/ada564f9-6f32-4166-bc40-582040b35b88)
 
+### Logs
 ![Capture d'écran 2024-12-11 152748](https://github.com/user-attachments/assets/842e1bd1-9bca-49d7-90c6-11ff935b0ebf)
 
+## Problèmes
 ![Capture d'écran 2024-12-11 155823](https://github.com/user-attachments/assets/8094fca2-d640-4df0-bb21-1bb5a856be02)
 
 ![Capture d'écran 2024-12-11 160034](https://github.com/user-attachments/assets/d5873805-d987-498e-8295-6536686947e5)
