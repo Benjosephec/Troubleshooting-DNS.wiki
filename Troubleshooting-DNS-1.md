@@ -1,6 +1,7 @@
 ## Observations
 Apres avoir démarré tout mes services sans problème visible.  
 Je ping d'abord le dns de google (`8.8.8.8` et le ping fonctionne, ensuite je ping `www.google.com` mais cela ne marche pas et je reçois l'erreur `Temporary failure in name resolution`
+
 ![Capture d'écran 2024-12-11 143844](https://github.com/user-attachments/assets/2258e410-e59e-403e-83c1-34cb0ffdbb15)
 
 ## Outils
@@ -8,6 +9,9 @@ Je ping d'abord le dns de google (`8.8.8.8` et le ping fonctionne, ensuite je pi
 ### Wireshark 
 pour essayer de trouver l'erreur je lance donc une capture entre le switch et le dns et je reping `www.google.com` et je vois que mes requêtes son refusées.
 ![Capture d'écran 2024-12-11 145806](https://github.com/user-attachments/assets/126194b2-03b6-4d3d-9497-8fc9546efc46)
+
 ![Capture d'écran 2024-12-11 145921](https://github.com/user-attachments/assets/5eec7e84-28dd-40b7-9df2-a81f850e30da)
+
 ![Capture d'écran 2024-12-11 150321](https://github.com/user-attachments/assets/e1be8869-7791-4ef7-99ac-8434a28446ab)
+
 ![Capture d'écran 2024-12-11 150716](https://github.com/user-attachments/assets/3a1a8d7c-3be1-46ef-afee-b773b2f25a09)
