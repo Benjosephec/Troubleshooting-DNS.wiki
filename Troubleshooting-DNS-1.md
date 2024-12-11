@@ -14,6 +14,9 @@ pour essayer de trouver l'erreur je lance donc une capture entre le switch et le
 Je vais donc ensuite voir les logs du résolveur car j'ai lancer avec `named -g` et je vois cette erreur `allow-query-cache did not match`
 ![Capture d'écran 2024-12-11 145921](https://github.com/user-attachments/assets/5eec7e84-28dd-40b7-9df2-a81f850e30da)
 
+## Problème
+L'erreur provient donc probablement du fichier de config du résolveur, je le check avec `named-checkconf` et il n'y pas de problème, puis j'ouvre le fichier de config et je me rend compte que la plage ip est mal configurée car elle prend les ip 192.168.1.0 alors que le réseau est 192.168.0.0
 ![Capture d'écran 2024-12-11 150321](https://github.com/user-attachments/assets/e1be8869-7791-4ef7-99ac-8434a28446ab)
 
+## Résolution
 ![Capture d'écran 2024-12-11 150716](https://github.com/user-attachments/assets/3a1a8d7c-3be1-46ef-afee-b773b2f25a09)
