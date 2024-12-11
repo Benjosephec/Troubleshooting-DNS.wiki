@@ -1,6 +1,6 @@
 ## Observations
-Apres avoir démarré tout mes services sans problème visible.
-Je ping d'abord le dns de google et le ping fonctionne, ensuite je ping `www.google.com`
+Apres avoir démarré tout mes services sans problème visible.  
+Je ping d'abord le dns de google (`8.8.8.8` et le ping fonctionne, ensuite je ping `www.google.com` mais cela ne marche pas.  
 ![Capture d'écran 2024-12-11 143844](https://github.com/user-attachments/assets/2258e410-e59e-403e-83c1-34cb0ffdbb15)
 ![Capture d'écran 2024-12-11 145806](https://github.com/user-attachments/assets/126194b2-03b6-4d3d-9497-8fc9546efc46)
 ![Capture d'écran 2024-12-11 145921](https://github.com/user-attachments/assets/5eec7e84-28dd-40b7-9df2-a81f850e30da)
