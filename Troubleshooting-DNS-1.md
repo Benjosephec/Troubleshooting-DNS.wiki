@@ -19,4 +19,8 @@ L'erreur provient donc probablement du fichier de config du résolveur, je le ch
 ![Capture d'écran 2024-12-11 150321](https://github.com/user-attachments/assets/e1be8869-7791-4ef7-99ac-8434a28446ab)
 
 ## Résolution
+je chnage donc 192.168.1.0 par 192.168.0.0 dans la section allow-recursion du fichier de configuration du resolveur.
+![image](https://github.com/user-attachments/assets/9d39cf78-17de-4019-9e14-ffab726130d0)
+
+on peut voir que après les pings fonctionnent sans problèmes
 ![Capture d'écran 2024-12-11 150716](https://github.com/user-attachments/assets/3a1a8d7c-3be1-46ef-afee-b773b2f25a09)
