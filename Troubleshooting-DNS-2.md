@@ -21,6 +21,7 @@
 
 ![Capture d'écran 2024-12-11 160352](https://github.com/user-attachments/assets/1828d314-6b7e-40b3-9eb1-41854173b99a)
 
+## Résolution
 ![Capture d'écran 2024-12-11 160453](https://github.com/user-attachments/assets/4449a0c3-66b9-455f-b348-cd1bbfbd0ece)
 
 ![Capture d'écran 2024-12-11 160808](https://github.com/user-attachments/assets/26a8e234-190c-4f25-b31a-c779e03a7bd4)
