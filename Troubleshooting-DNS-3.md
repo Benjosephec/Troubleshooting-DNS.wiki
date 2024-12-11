@@ -13,9 +13,14 @@ Puis je lance une capture wireshark et j'ai une erreur similaire et l'erreur net
 Pour vérifier si le problème vient du soa je fait un dig en utilisant le serveur soa directement avec le @ et il marche donc ce n'est pas le soa le problème.
 ![Capture d'écran 2024-12-11 162031](https://github.com/user-attachments/assets/3af80d9a-df62-45b1-8253-291e9ecae7e3)
 
-Le problème vient donc du résolveur et surement du forward entre le résolveur et le soa ce que je vais vérifier dans le fichier de configuration.  Et effictivement on se rend compte que les zones ne sont même oas configurées.
+## Problèmes
+Le problème vient donc du résolveur et surement du forward entre le résolveur et le soa ce que je vais vérifier dans le fichier de configuration.  Et effictivement on se rend compte que les zones ne sont même pas configurées.
 ![Capture d'écran 2024-12-11 162311](https://github.com/user-attachments/assets/5b314d3b-8e23-4b6e-835a-1721ad050376)
 
+## Résolution
 Je configure donc les zones comme suit :
 ![Capture d'écran 2024-12-11 162522](https://github.com/user-attachments/assets/1157718b-9497-4b3f-b5b3-402c3921f5f5)
+
+on peut voir que après les pings fonctionnent sans problèmes
+
 ![Capture d'écran 2024-12-11 162840](https://github.com/user-attachments/assets/4cd6360a-8126-4bca-b53f-4d3e5d914d2f)
