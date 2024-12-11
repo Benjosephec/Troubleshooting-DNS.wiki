@@ -27,9 +27,12 @@ Je recheck pour être sur et pareil sur le soa mais plus de problème mais le pi
 Je fais donc un netsat et je vois que le soa n'est à l'écoute que sur son adresse de loopback ce qui n'est pas bon
 ![Capture d'écran 2024-12-11 160256](https://github.com/user-attachments/assets/c79af8d3-0a9e-4d15-a397-60d2db1c2fdf)
 
+On peut voir ici que sur le listen-on le soa n'est à l'écoute que de son adresse de loopback
 ![Capture d'écran 2024-12-11 160352](https://github.com/user-attachments/assets/1828d314-6b7e-40b3-9eb1-41854173b99a)
 
 ## Résolution
+Je modifie donc la ligne du listen-on en modifiant l'adresse de loopback par any
 ![Capture d'écran 2024-12-11 160453](https://github.com/user-attachments/assets/4449a0c3-66b9-455f-b348-cd1bbfbd0ece)
 
+on peut voir que après les pings fonctionnent sans problèmes
 ![Capture d'écran 2024-12-11 160808](https://github.com/user-attachments/assets/26a8e234-190c-4f25-b31a-c779e03a7bd4)
