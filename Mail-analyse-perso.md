@@ -25,6 +25,8 @@ Bob, pour lire son mail, utilise un **client de messagerie** qui emploie le prot
 
 ---
 
+# Analyse de traces
+
 
 # Analyse des échanges SMTP
 La capture montre les étapes de la communication **SMTP** entre **192.168.1.4** (client) et **217.12.11.66** (serveur SMTP) :
