@@ -1,3 +1,5 @@
+# Fonctionnement du système de réception et d'envoi du mail
+
 # Explications avec Schéma
 
 ![image](https://github.com/user-attachments/assets/1e7fa113-53c0-4a62-8b2b-0ff0ecad7464)
