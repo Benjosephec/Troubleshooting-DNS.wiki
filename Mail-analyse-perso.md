@@ -1,6 +1,6 @@
 # Explications avec Schéma
 
-![Schéma Mail 3.4 VDS](https://vvandenschrieck.github.io/syllabus-admin-I/3-couche-applicative/3.4.%20Le%20service%20Mail.html)
+![image](https://github.com/user-attachments/assets/1e7fa113-53c0-4a62-8b2b-0ff0ecad7464)
 
 _Schéma extrait du cours Mail 3.4 VDS_
 
