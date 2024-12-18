@@ -1,3 +1,29 @@
+# Explications avec Schéma
+
+![Schéma Mail 3.4 VDS](https://vvandenschrieck.github.io/syllabus-admin-I/3-couche-applicative/3.4.%20Le%20service%20Mail.html)
+
+_Schéma extrait du cours Mail 3.4 VDS_
+
+## Étapes du Transfert du Mail
+
+### Étape 1 : Envoi du mail
+Alice, ayant l'adresse mail **alice@a.net**, souhaite envoyer un message à son ami Bob dont l'adresse est **bob@b.net**. L'envoi du mail utilise le protocole **SMTP** (Simple Mail Transfer Protocol).
+
+### Étape 2 : Résolution du domaine
+Le mail d'Alice passe d'abord par le serveur **MX** de **a.net**. Ce serveur effectue une requête au serveur **DNS** pour résoudre le domaine **b.net** de l'adresse de Bob. L'objectif est de trouver l'adresse du serveur correspondant.
+
+### Étape 3 : Envoi du mail au serveur b.net
+Une fois l'adresse du serveur **MX** de **b.net** trouvée, le serveur **MX** d'Alice envoie le mail à **b.net** via le protocole **SMTP**.
+
+### Étape 4 : Stockage du mail dans la mailbox
+Le serveur **MX** de **b.net** reçoit le mail et le place dans la **mailbox** de Bob, où il est stocké en attendant qu'il soit consulté.
+
+### Étape 5 : Consultation du mail
+Bob, pour lire son mail, utilise un **client de messagerie** qui emploie le protocole **IMAP** pour accéder à sa **mailbox** et récupérer le message, qu'il peut alors lire.
+
+---
+
+
 # Analyse des échanges SMTP
 La capture montre les étapes de la communication **SMTP** entre **192.168.1.4** (client) et **217.12.11.66** (serveur SMTP) :
 ![image](https://github.com/user-attachments/assets/e34a42a8-a656-4526-919f-915c71b3dbdd)
